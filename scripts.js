@@ -44,7 +44,7 @@ async function gerarCodigo() {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
-            "Authorization": "Bearer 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"
+            "Authorization": "Bearer <key>"
         },
         body: JSON.stringify({
             model: "llama-3.3-70b-versatile",
